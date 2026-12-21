@@ -271,7 +271,7 @@ fun_cap = annual_surplus * base_a["fun_cap_pct"]
 tab_ov, tab_proj, tab_dec, tab_acct = st.tabs(["Overview", "40–50 Yr", "Decisions", "Accounts"])
 
 with tab_ov:
-    c1, c2, c3, c4 = st.columns(2)
+    c1, c2, c3, c4 = st.columns(4)
     c1.metric("Total Net Worth", fmt_k(net_worth), f"{fmt_k(total_assets)} assets")
     c2.metric("Liquid Portfolio", fmt_k(liquid_portfolio), "Cash + Retirement + Taxable")
     c3.metric("Total Debt", fmt_k(debt), "Mortgage + Cards")
