@@ -30,7 +30,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-DEFAULT_SHEET_ID = "1cF3aIQs-IovOvFIvm1bD8Xvrl3qKE9yMV2tISSr1t88"
+DEFAULT_SHEET_ID = ""
 SS_MULTIPLIERS = {62: 0.70, 67: 1.00, 70: 1.24}
 
 SAMPLE_ACCOUNTS = pd.DataFrame(
