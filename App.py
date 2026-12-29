@@ -64,8 +64,8 @@ SAMPLE_ACCOUNTS = pd.DataFrame(
 SAMPLE_ASSUMPTIONS = {
     "current_age": 46,
     "gross_income": 216981.0,
-    "net_monthly_income": 11461.0,
-    "core_monthly_expenses": 7800.0,
+    "net_monthly_income": 12073.29,
+    "core_monthly_expenses": 11059.61,
     "annual_core_save": 51624.0,
     "annual_529_save": 0.0,
     "home_maint_rate": 0.01,
@@ -271,7 +271,7 @@ def load_sheet_data():
                 if len(r) < 3:
                     continue
                 label = str(r[1]).lower()
-                if "net take-home pay" in label:
+                if "total recorded net income" in label or "net take-home pay" in label:
                     v = parse_money(r[2])
                     if v > 0:
                         assumptions["net_monthly_income"] = v
